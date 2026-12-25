@@ -26,6 +26,7 @@
 | **[Cyber Sentinel](https://github.com/kartavyashinde07/cyber-sentinel)** | AI-powered cybersecurity and fraud intelligence platform for banking: multi-tenant SOC, Isolation Forest fraud ML, AI investigation and attack reconstruction, and human-approved response workflows. | `Python` `FastAPI` `Scikit-learn` `AI Agents` |
 | **[Smart Car Parking Management System](https://github.com/kartavyashinde07/carparking)** | Full-stack parking management platform with a live slot map, role-based driver, partner and admin consoles, bookings, billing, and payment workflows. | `Python` `Flask` `PostgreSQL` `SQLAlchemy` `Leaflet` |
 | **[The Milky Man](https://themilkyman.in)** | Live production subscription and delivery business for farm-fresh raw cow milk: online subscriptions, dynamic ETA and delivery routing, UPI payment verification, and automated month-end billing. Private repo; live at themilkyman.in. | `Node.js` `Express` `PostgreSQL (Supabase)` `UPI` |
+| **[XAUUSD Zone & Pullback Research Backtester](https://github.com/kartavyashinde07/forex_ai)** | Local-first Streamlit research workbench for visually backtesting a rule-based XAUUSD (Gold) strategy: M15 trendline zones, M1 50% pullback execution, trade simulation, and a full rejection audit. | `Python` `Streamlit` `Plotly` `Pandas` `pytest` |
 
 ---
 
