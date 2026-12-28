@@ -23,6 +23,7 @@
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
+| **[RepoPrep AI](https://github.com/kartavyashinde07/repoprep-ai)** | Local-first FastAPI app that turns a GitHub repo or local project folder into a grounded, interview-ready study guide and PDF with verified code citations, concept cards, and syllabus audit. | `Python` `FastAPI` `SQLAlchemy` `SQLite` `Gemini` `ReportLab` `pytest` |
 | **[NoteClean AI](https://github.com/kartavyashinde07/noteclean-ai)** | Browser-based AI study-notes studio that turns PDFs into handwritten-style notebook pages: PDF cleanup in a Web Worker, offline study enhancement, code-aware formatting, and Fast or High-Res PDF/PNG export. | `TypeScript` `React` `Vite` `PDF.js` `Web Workers` |
 | **[Cyber Sentinel](https://github.com/kartavyashinde07/cyber-sentinel)** | AI-powered cybersecurity and fraud intelligence platform for banking: multi-tenant SOC, Isolation Forest fraud ML, AI investigation and attack reconstruction, and human-approved response workflows. | `Python` `FastAPI` `Scikit-learn` `AI Agents` |
 | **[Smart Car Parking Management System](https://github.com/kartavyashinde07/carparking)** | Full-stack parking management platform with a live slot map, role-based driver, partner and admin consoles, bookings, billing, and payment workflows. | `Python` `Flask` `PostgreSQL` `SQLAlchemy` `Leaflet` |
